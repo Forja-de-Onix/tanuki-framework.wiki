@@ -11,6 +11,7 @@ A lightweight PHP MVC framework for developers who like vanilla PHP.
 - [Controllers & Requests](Controllers-and-Requests)
 - [Models](Models)
 - [Views & Layout](Views-and-Layout)
+- [Extension Isolation](Extension-Isolation)
 - [Global Helpers](Global-Helpers)
 - [Security](Security)
 
